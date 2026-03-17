@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Mosquito Controller</title>
+
+<style>
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    margin:0;
+    background: #eef2f7;
+}
+
+/* HEADER */
+header{
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+}
+
+header h1{
+    margin:0;
+    font-size:32px;
+}
+
+header p{
+    margin-top:5px;
+    font-size:14px;
+    opacity:0.9;
+}
+
+/* NAVBAR */
+nav{
+    background:#ffffff;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    text-align:center;
+    padding:10px;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+}
+
+nav a:hover{
+    color:#2a5298;
+}
+
+/* SECTION CARD */
+section{
+    background:white;
+    margin:25px auto;
+    padding:25px;
+    width:85%;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+
+h2{
+    color:#1e3c72;
+}
+
+/* LIST STYLE */
+ul{
+    line-height:1.8;
+}
+
+/* IMAGE SECTION FIX */
+.images{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.images img{
+    width:480px;
+    height:300px;
+    object-fit:cover;
+    border-radius:10px;
+    transition: transform 0.3s;
+}
+
+.images img:hover{
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+footer{
+    background:#1e3c72;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:30px;
+}
+
+.contact p{
+    margin:6px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    section{
+        width:95%;
+    }
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<header>
+<h1>Smart Mosquito Controller</h1>
+<p>Simple Solutions for Bigger Problems</p>
+</header>
+
+<nav>
+<a href="#project">Project</a>
+<a href="#problem">Problem</a>
+<a href="#components">Components</a>
+<a href="#benefits">Benefits</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="project">
+<h2>1. What is the Project</h2>
+<p>
+A Smart Air Barrier System installed above doors that creates a controlled airflow to prevent mosquitoes from entering indoor spaces without using chemicals.
+</p>
+</section>
+
+<section id="problem">
+<h2>2. Problem Statement</h2>
+<p>
+Mosquitoes easily enter homes through open doors, especially in countries like India, spreading diseases such as Dengue Fever and Malaria.
+Existing solutions (nets, sprays, coils) are either ineffective, harmful, or inconvenient.
+</p>
+</section>
+
+<section id="components">
+<h2>3. Components Used and How it Works</h2>
+
+<h3>Components Used</h3>
+<ul>
+<li>Centrifugal Blower (Air Source)</li>
+<li>Air Channel / Nozzle</li>
+<li>PIR Motion Sensor</li>
+<li>UV LED (optional for prototype)</li>
+<li>Controller</li>
+</ul>
+
+<h3>How it Works</h3>
+<p>
+Detection
+PIR sensor detects a person approaching the door.
+
+Activation
+System turns ON automatically.
+
+Air Barrier Formation
+Blower creates a high-speed downward airflow across the door.
+
+Mosquito Control
+
+Mosquitoes cannot fly against strong airflow
+
+They are pushed away from entering
+
+Optional Enhancement
+UV light attracts mosquitoes near the barrier → easier to repel
+</p>
+</section>
+
+<section>
+<h2>Project Images</h2>
+
+<div class="images">
+
+<img src="image1.jpg" alt="Project Image 1">
+<img src="image2.jpg" alt="Project Image 2">
+
+</div>
+
+</section>
+
+<section id="benefits">
+<h2>4. Benefits</h2>
+
+<ul>
+<li>Chemical-free solution (safe for humans)</li>
+<li>Reduces disease risk</li>
+<li>Automatic operation (energy efficient)/li>
+<li>Can be used in homes, hospitals, shops</li>
+<li>Also reduces dust entry (extra advantage)</li>
+</ul>
+
+</section>
+
+<footer id="contact">
+
+<h2>Contact Details</h2>
+
+<div class="contact">
+<p><strong>Name:</strong> Sanjay M</p>
+<p><strong>Email:</strong> sanjaym21012010@gmail.com</p>
+<p><strong>Phone:</strong> +91 9487601507</p>
+<p><strong>Address:</strong> Puducherry</p>
+</div>
+
+</footer>
+
+</body>
+</html>
